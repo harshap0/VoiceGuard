@@ -197,7 +197,7 @@ Contributions and suggestions are welcome.
 
 ## License
 
-Add a `LICENSE` file (MIT is a common choice) and state it here.
+MIT License. See [LICENSE](LICENSE) for details.
 
 ## Author
 
