@@ -180,7 +180,7 @@ Open the local URL that Streamlit prints (usually `http://localhost:8501`), choo
 ## Roadmap
 
 - [ ] Connect the claim-versus-official-notice comparison (`compare_claim_with_official_notice` in `verifier.py`) to the interface
-- [ ] Automated tests for the verifier and the URL-safety checks
+- [x] Automated tests for the verifier (URL-safety tests still to add)
 - [ ] Re-validate redirect targets when fetching links
 - [ ] OCR support for scanned PDF notices
 - [ ] Handle negation, so fraud warnings are not flagged as risks
