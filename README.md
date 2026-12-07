@@ -161,7 +161,9 @@ streamlit run app.py
 
 Open the local URL that Streamlit prints (usually `http://localhost:8501`), choose your language, then pick a method: website link, pasted notice, voice, or compare.
 
-![VoiceGuard screenshot](docs/screenshot.png)
+## Application Screenshot
+
+![VoiceGuard](screenshots/voiceguard-home.png)
 
 ## Limitations
 
