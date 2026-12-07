@@ -163,7 +163,7 @@ Open the local URL that Streamlit prints (usually `http://localhost:8501`), choo
 
 ## Application Screenshot
 
-![Uploading voiceguard-home.jpg…]()
+![VoiceGuard Screenshot](./voiceguard-home.jpg)
 
 
 
