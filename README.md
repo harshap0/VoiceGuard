@@ -163,7 +163,8 @@ Open the local URL that Streamlit prints (usually `http://localhost:8501`), choo
 
 ## Application Screenshot
 
-![VoiceGuard](screenshots/voiceguard-home.png)
+![Uploading Screenshot 2026-12-07 at 11.21.32 AM.jpg…]()
+
 
 ## Limitations
 
