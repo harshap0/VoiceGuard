@@ -148,14 +148,13 @@ def extract_application_dates(text):
     }
 
     date_regex = (
-        r"\b\d{1,2}[/-]\d{1,2}[/-]\d{4}\b"
+        r"(?:\b\d{1,2}[/-]\d{1,2}[/-]\d{4}\b"
         r"|\b\d{1,2}\s+"
         r"(?:jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|"
         r"may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|"
         r"oct(?:ober)?|nov(?:ember)?|dec(?:ember)?)"
-        r"\s*,?\s+\d{4}\b"
+        r"\s*,?\s+\d{4}\b)"
     )
-
     normalized_text = re.sub(r"\s+", " ", text)
 
     start_patterns = [
@@ -165,7 +164,7 @@ def extract_application_dates(text):
         r"registration\s+(?:start|starting)\s+date\s*[:\-]?\s*(" + date_regex + r")",
         r"आवेदन\s+प्रारंभ\s+तिथि\s*[:\-]?\s*(" + date_regex + r")",
         r"અરજી\s+શરૂ\s+થવાની\s+તારીખ\s*[:\-]?\s*(" + date_regex + r")",
-        r"between\s+date\s*[:\-]?\s*" + date_regex + r".{0,100}?\bto\s+date\s*[:\-]?\s*(" + date_regex + r")",
+        r"between\s+date\s*[:\-]?\s*(" + date_regex + r").{0,100}?\bto\s+date\s*[:\-]?\s*" + date_regex,
     ]
 
 
