@@ -296,6 +296,10 @@ def extract_recruitment_details(transcript):
     application_dates = extract_application_dates(text)
     details.update(application_dates)
 
+    details["government_level"] = list(dict.fromkeys(details["government_level"]))
+
+  
+
     return details
 
 def check_official_domain(source_url):
